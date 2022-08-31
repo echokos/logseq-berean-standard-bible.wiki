@@ -1,5 +1,3 @@
-# Berean Standard (Study) Bible Markdown for Logseq
-
 I've reformatted the BSB for use in Logseq so that bible verses can be used anywhere in Logseq by using block references (()).  The original files are [located here](https://bereanbible.com/bsb.txt) and the license is as follows:
 
 > The Holy Bible, Berean Study Bible, Copyright ©2016, 2020 by Bible Hub. All Rights Reserved Worldwide.	
